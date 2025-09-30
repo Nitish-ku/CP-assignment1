@@ -1,0 +1,24 @@
+This flowchart calculates the factorial of a non-negative integer 'n'.
+
+**Flowchart Description:**
+
+1.  **Start:** The flowchart begins with an oval shape labeled "Start".
+
+2.  **Input:** A parallelogram shape is used to represent the input step, labeled "Read n".
+
+3.  **Initialization:** A rectangle shape is used for initialization. It contains two assignments:
+    *   `factorial = 1`
+    *   `i = 1`
+
+4.  **Decision:** A diamond shape is used for the decision step. It checks the condition `i <= n`.
+    *   **If the condition is true (Yes):** The flow proceeds to the processing step.
+    *   **If the condition is false (No):** The flow proceeds to the output step.
+
+5.  **Processing:** A rectangle shape is used for the processing step. It contains two operations:
+    *   `factorial = factorial * i`
+    *   `i = i + 1`
+    After this step, the flow loops back to the decision step (step 4).
+
+6.  **Output:** A parallelogram shape is used to represent the output step, labeled "Print factorial".
+
+7.  **End:** The flowchart ends with an oval shape labeled "End".

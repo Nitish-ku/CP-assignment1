@@ -1,0 +1,23 @@
+This flowchart displays the multiplication table of a given number (e.g., 5).
+
+**Flowchart Description:**
+
+1.  **Start:** The flowchart begins with an oval shape labeled "Start".
+
+2.  **Input:** A parallelogram shape is used to represent the input step, labeled "Read number".
+
+3.  **Initialization:** A rectangle shape is used for initialization. It contains the assignment `i = 1`.
+
+4.  **Decision:** A diamond shape is used for the decision step. It checks the condition `i <= 10`.
+    *   **If the condition is true (Yes):** The flow proceeds to the processing and output steps.
+    *   **If the condition is false (No):** The flow proceeds to the end.
+
+5.  **Processing:** A rectangle shape is used for the processing step. It contains the calculation `result = number * i`.
+
+6.  **Output:** A parallelogram shape is used to represent the output step, labeled "Print number, 'x', i, '=', result".
+
+7.  **Increment:** A rectangle shape is used for the increment step. It contains the assignment `i = i + 1`.
+
+8.  **Loop:** After the increment step, the flow loops back to the decision step (step 4).
+
+9.  **End:** The flowchart ends with an oval shape labeled "End".

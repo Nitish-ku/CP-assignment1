@@ -1,0 +1,15 @@
+The key difference between system software and application software lies in their purpose and interaction with the user and the computer hardware.
+
+**System Software:**
+System software is designed to manage and control the computer's hardware and provide a platform for running application software. It operates in the background and is not directly used by the end-user. System software is essential for the basic functioning of the computer.
+
+*   **Examples of System Software:**
+    1.  **Operating System (OS):** The OS (e.g., Windows, macOS, Linux) manages the computer's resources, such as the CPU, memory, and storage, and provides a user interface.
+    2.  **Device Drivers:** These are programs that control specific hardware devices, such as printers, graphics cards, and network adapters.
+
+**Application Software:**
+Application software is designed to perform specific tasks for the end-user. It is the software that people interact with directly to accomplish their work or for entertainment. Application software runs on top of the system software.
+
+*   **Examples of Application Software:**
+    1.  **Web Browser:** A web browser (e.g., Google Chrome, Mozilla Firefox) is used to access and view websites on the internet.
+    2.  **Word Processor:** A word processor (e.g., Microsoft Word, Google Docs) is used to create, edit, and format text documents.

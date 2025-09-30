@@ -1,0 +1,17 @@
+This flowchart checks whether a given number is even or odd.
+
+**Flowchart Description:**
+
+1.  **Start:** The flowchart begins with an oval shape labeled "Start".
+
+2.  **Input:** A parallelogram shape is used to represent the input step, labeled "Read number".
+
+3.  **Decision:** A diamond shape is used for the decision step. It checks the condition `number % 2 == 0`.
+    *   **If the condition is true (Yes):** The flow proceeds to the "Even" output step.
+    *   **If the condition is false (No):** The flow proceeds to the "Odd" output step.
+
+4.  **Output (Even):** A parallelogram shape is used to represent the output step, labeled "Print 'The number is Even'".
+
+5.  **Output (Odd):** A parallelogram shape is used to represent the output step, labeled "Print 'The number is Odd'".
+
+6.  **End:** After either output step, the flow proceeds to the end, which is an oval shape labeled "End".

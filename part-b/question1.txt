@@ -1,0 +1,15 @@
+A computer system can be broadly divided into three main components: the Input Unit, the Central Processing Unit (CPU), and the Output Unit. The CPU is further divided into the Arithmetic Logic Unit (ALU) and the Control Unit (CU). The system also includes Memory.
+
+**Block Diagram Description:**
+
+The block diagram shows the CPU at the center, with arrows indicating the flow of data and control signals. The Input Unit is on the left, sending data to the CPU. The Output Unit is on the right, receiving processed data from the CPU. The Memory unit is connected to the CPU, with bidirectional arrows showing that data can be read from and written to memory.
+
+*   **Input Unit:** This unit is responsible for accepting data and instructions from the user. It converts the input into a computer-understandable format. Examples include a keyboard and mouse.
+
+*   **Central Processing Unit (CPU):** The CPU is the brain of the computer. It performs all the processing of data and instructions.
+    *   **Arithmetic Logic Unit (ALU):** The ALU performs all arithmetic (addition, subtraction, etc.) and logical (AND, OR, NOT) operations.
+    *   **Control Unit (CU):** The CU controls and coordinates the activities of all the other units of the computer. It fetches instructions from memory, decodes them, and sends control signals to the appropriate units for execution.
+
+*   **Output Unit:** This unit is responsible for displaying the processed data to the user in a human-understandable format. Examples include a monitor and printer.
+
+*   **Memory:** The memory unit stores data and instructions that are currently being processed by the CPU. It is divided into Primary Memory (RAM, ROM) and Secondary Memory (Hard Disk, SSD).

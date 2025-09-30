@@ -1,0 +1,15 @@
+Input and output devices are essential components of a computer system that allow users to interact with the computer and receive feedback from it.
+
+**Input Devices:**
+Input devices are hardware components that allow users to provide data, instructions, and commands to a computer. They convert human-understandable information into a format that the computer can process. These devices are the primary way for users to interact with and control the computer.
+
+*   **Examples of Input Devices:**
+    1.  **Keyboard:** A keyboard is a primary input device that allows users to input text, numbers, and commands into the computer by pressing keys.
+    2.  **Mouse:** A mouse is a pointing device that allows users to interact with graphical user interfaces (GUIs) by moving a cursor on the screen and clicking on icons, menus, and other objects.
+
+**Output Devices:**
+Output devices are hardware components that display or present the results of the computer's processing to the user. They convert the computer's electronic signals into a human-understandable format, such as text, graphics, audio, or video.
+
+*   **Examples of Output Devices:**
+    1.  **Monitor:** A monitor is a primary output device that displays visual information, such as text, images, and videos, to the user.
+    2.  **Printer:** A printer is an output device that produces a hard copy of electronic documents or images on paper.

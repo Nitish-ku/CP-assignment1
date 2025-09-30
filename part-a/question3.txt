@@ -1,0 +1,7 @@
+The Arithmetic Logic Unit (ALU) and the Control Unit (CU) are two essential components of a computer's Central Processing Unit (CPU).
+
+**Arithmetic Logic Unit (ALU):**
+The ALU is responsible for performing all arithmetic and logical operations within the computer. Arithmetic operations include addition, subtraction, multiplication, and division. Logical operations involve comparisons, such as AND, OR, NOT, and XOR, which are used to make decisions based on the data. The ALU is the computational core of the CPU, carrying out the calculations and manipulations required to process data.
+
+**Control Unit (CU):**
+The Control Unit acts as the nerve center of the computer. It does not execute any instructions itself but directs and coordinates the activities of the entire computer system. The CU fetches instructions from the main memory, decodes them, and then sends control signals to the appropriate components, such as the ALU and input/output devices, to execute the instructions. It manages the flow of data and instructions within the CPU and between the CPU and other parts of the computer.

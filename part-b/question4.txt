@@ -1,0 +1,48 @@
+**1. (1011)₂ → Decimal**
+
+To convert a binary number to decimal, we multiply each digit by its corresponding power of 2 and then add the results.
+
+(1011)₂ = (1 * 2³) + (0 * 2²) + (1 * 2¹) + (1 * 2⁰)
+= (1 * 8) + (0 * 4) + (1 * 2) + (1 * 1)
+= 8 + 0 + 2 + 1
+= 11
+
+So, (1011)₂ = (11)₁₀
+
+**2. (45)₁₀ → Binary**
+
+To convert a decimal number to binary, we repeatedly divide the number by 2 and record the remainders. The binary number is the remainders read in reverse order.
+
+45 / 2 = 22 remainder 1
+22 / 2 = 11 remainder 0
+11 / 2 = 5 remainder 1
+5 / 2 = 2 remainder 1
+2 / 2 = 1 remainder 0
+1 / 2 = 0 remainder 1
+
+Reading the remainders from bottom to top, we get 101101.
+
+So, (45)₁₀ = (101101)₂
+
+**3. (2F)₁₆ → Decimal**
+
+To convert a hexadecimal number to decimal, we multiply each digit by its corresponding power of 16 and then add the results. Note that F in hexadecimal is equal to 15 in decimal.
+
+(2F)₁₆ = (2 * 16¹) + (15 * 16⁰)
+= (2 * 16) + (15 * 1)
+= 32 + 15
+= 47
+
+So, (2F)₁₆ = (47)₁₀
+
+**4. (125)₈ → Binary**
+
+To convert an octal number to binary, we convert each octal digit to its 3-bit binary equivalent.
+
+1 in octal is 001 in binary.
+2 in octal is 010 in binary.
+5 in octal is 101 in binary.
+
+Combining these, we get 001010101.
+
+So, (125)₈ = (001010101)₂

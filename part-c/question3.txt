@@ -1,0 +1,14 @@
+This algorithm converts a temperature from Celsius to Fahrenheit.
+
+**Step 1: Start**
+
+**Step 2: Read the temperature in Celsius**
+   - Read celsius
+
+**Step 3: Calculate the temperature in Fahrenheit**
+   - fahrenheit = (celsius * 9/5) + 32
+
+**Step 4: Print the temperature in Fahrenheit**
+   - Print "The temperature in Fahrenheit is: " + fahrenheit
+
+**Step 5: End**

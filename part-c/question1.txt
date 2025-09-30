@@ -1,0 +1,21 @@
+An algorithm to find the largest of three numbers (num1, num2, and num3) can be described as follows:
+
+**Step 1: Start**
+
+**Step 2: Read the three numbers**
+   - Read num1
+   - Read num2
+   - Read num3
+
+**Step 3: Compare the numbers to find the largest**
+   - **If** num1 is greater than or equal to num2 AND num1 is greater than or equal to num3, **then**
+     - largest = num1
+   - **Else if** num2 is greater than or equal to num1 AND num2 is greater than or equal to num3, **then**
+     - largest = num2
+   - **Else**
+     - largest = num3
+
+**Step 4: Print the largest number**
+   - Print "The largest number is: " + largest
+
+**Step 5: End**

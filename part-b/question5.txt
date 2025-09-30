@@ -1,0 +1,14 @@
+Open-source software (OSS) is software that is distributed with its source code, making it available for use, modification, and distribution with its original rights. The source code is the part of the software that most computer users don't ever see; it's the code computer programmers can manipulate to change how a piece of software—a "program" or "application"—works. Programmers who have access to a computer program's source code can improve that program by adding features to it or fixing parts that don't always work correctly.
+
+**Key Principles of Open-Source Software:**
+
+*   **Free Redistribution:** The software can be freely given away or sold.
+*   **Source Code:** The source code must be included or freely obtainable.
+*   **Derived Works:** The license must allow for modifications and derived works.
+*   **No Discrimination:** The license must not discriminate against any person or group.
+
+**Examples of Open-Source Software:**
+
+1.  **Linux:** Linux is a family of open-source Unix-like operating systems based on the Linux kernel. It is one of the most prominent examples of free and open-source software collaboration. Thousands of developers from around the world contribute to the Linux kernel.
+
+2.  **Mozilla Firefox:** Firefox is a free and open-source web browser developed by the Mozilla Foundation. Its source code is open to the public, allowing anyone to view, modify, and contribute to the project.

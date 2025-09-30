@@ -1,0 +1,16 @@
+The Graphics Processing Unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device. In modern computers, the role of the GPU has expanded beyond just graphics rendering to include general-purpose computing.
+
+**Role of GPU in Modern Computers:**
+
+*   **Graphics Rendering:** The primary role of the GPU is to render 2D and 3D graphics for applications such as video games, computer-aided design (CAD), and video editing.
+*   **Parallel Processing:** GPUs are highly parallel processors with thousands of cores, making them ideal for tasks that can be broken down into smaller, parallel sub-tasks. This has led to their use in scientific computing, machine learning, and cryptocurrency mining.
+*   **Video Encoding and Decoding:** GPUs can accelerate the encoding and decoding of video, resulting in smoother video playback and faster video editing.
+
+**Difference between GPU and CPU:**
+
+| Feature | CPU (Central Processing Unit) | GPU (Graphics Processing Unit) |
+| :--- | :--- | :--- |
+| **Core Design** | A few powerful cores designed for sequential processing. | Thousands of smaller cores designed for parallel processing. |
+| **Task Specialization** | General-purpose processor for a wide range of tasks. | Specialized for parallel, repetitive tasks. |
+| **Processing Speed** | Faster for single-threaded, sequential tasks. | Faster for parallel, data-intensive tasks. |
+| **Memory** | Uses system RAM for storage. | Has its own dedicated VRAM for faster data access. |

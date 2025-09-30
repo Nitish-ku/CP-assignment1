@@ -1,0 +1,15 @@
+Computer memory is categorized into two main types: primary memory and secondary memory.
+
+**Primary Memory:**
+Primary memory is the main memory of the computer, directly accessible by the CPU. It is volatile, meaning that the data is lost when the power is turned off. Primary memory is used to store data and instructions that are currently being processed by the CPU.
+
+*   **RAM (Random Access Memory):** RAM is a type of volatile memory that is used to store data and programs that are currently in use. It is called "random access" because the CPU can access any part of the memory directly. The more RAM a computer has, the more programs it can run simultaneously without slowing down.
+
+*   **ROM (Read-Only Memory):** ROM is a type of non-volatile memory that stores the computer's boot-up instructions. The data in ROM is permanent and cannot be changed by the user. It is used to store the firmware that is required to start the computer.
+
+**Secondary Memory:**
+Secondary memory is used for long-term storage of data and programs. It is non-volatile, meaning that the data is retained even when the power is turned off. Secondary memory is slower than primary memory but has a much larger storage capacity.
+
+*   **Hard Disk Drive (HDD):** A hard disk drive is a traditional storage device that uses spinning magnetic disks to store data. HDDs are relatively inexpensive and offer large storage capacities, but they are slower than SSDs.
+
+*   **Solid-State Drive (SSD):** A solid-state drive is a newer storage device that uses flash memory to store data. SSDs are much faster, more durable, and more energy-efficient than HDDs, but they are also more expensive.
